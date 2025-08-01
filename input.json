@@ -1,0 +1,105 @@
+{
+    "variables": {
+        "N_poles": {
+            "value": 4,
+            "unit": "-",
+            "description": "Number of poles"
+        },
+        "N_slots": {
+            "value": 12,
+            "unit": "-",
+            "description": "Number of slots"
+        },
+        "D_so": {
+            "value": 100,
+            "unit": "mm",
+            "description": "Stator outer diameter"
+        },
+        "L_stk": {
+            "value": 30,
+            "unit": "mm",
+            "description": "Stacking length"
+        },
+        "g": {
+            "value": 0.5,
+            "unit": "mm",
+            "description": "Airgap length"
+        },
+        "T_can": {
+            "value": 1,
+            "unit": "mm",
+            "description": "Can thickness"
+        },
+        "alpha_slot": {
+            "value": 0.5,
+            "unit": "-",
+            "description": "The ratio of slot width and slot pitch on the slot center"
+        },
+        "zeta": {
+            "value": 0.5,
+            "unit": "-",
+            "description": "The ratio of slot depth and slot pitch on the airgap"
+        },
+        "alpha_m": {
+            "value": 0.7,
+            "unit": "-",
+            "description": "The ratio of magnet width and pole pitch on 1/3 from the magnet bottom"
+        },
+        "PC": {
+            "value": 0.5,
+            "unit": "-",
+            "description": "Permeance coefficient"
+        },
+        "B_r": {
+            "value": 1.2,
+            "unit": "-",
+            "description": "Residual flux density of the magnets"
+        },
+        "mu_r": {
+            "value": 1.05,
+            "unit": "-",
+            "description": "Relative permeability of the permanent magnets"
+        },
+        "K_r": {
+            "value": 1.1,
+            "unit": "-",
+            "description": "Reluctance coefficient"
+        },
+        "K_ls": {
+            "value": 0.95,
+            "unit": "-",
+            "description": "Leakage coefficient"
+        },
+        "B_sy": {
+            "value": 1.4,
+            "unit": "Tesla",
+            "description": "Maximum flux density on the stator back yoke"
+        },
+        "K_sf": {
+            "value": 0.4,
+            "unit": "-",
+            "description": "Slot fill factor"
+        },
+        "J_c": {
+            "value": 12,
+            "unit": "A_peak/mm2",
+            "description": "Current density of the conductors"
+        },
+        "V_dc": {
+            "value": 36,
+            "unit": "V",
+            "description": "DC link voltage"
+        },
+        "RPM": {
+            "value": 3600,
+            "unit": "RPM",
+            "description": "Rotating speed"
+        }
+    },
+    "sweep": {
+        "name": "zeta",
+        "from": 0.2,
+        "to": 2,
+        "count": 20
+    }
+}
